@@ -13,6 +13,27 @@ HTML
 시맨틱 태그: header, nav, main, article, section, footer 등 의미에 맞는 태그를 적극적으로 사용해요.
 
 HTML
+`<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>블로그 제목</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1><a href="/">블로그</a></h1>
+  </header>
+  <main>
+    <article>
+      <h2>첫 번째 글</h2>
+      <p>내용...</p>
+    </article>
+  </main>
+  <script src="js/main.js"></script>
+</body>
+</html>`
+
 
 `<!DOCTYPE html>`
 `<html lang="ko">`
